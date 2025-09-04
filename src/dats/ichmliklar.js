@@ -1,0 +1,22 @@
+export const ichimliklar = [
+  { id: 1, nom: "Coca-Cola", narx: 12000 },
+  { id: 2, nom: "Pepsi", narx: 11000 },
+  { id: 3, nom: "Fanta", narx: 11500 },
+  { id: 4, nom: "Sprite", narx: 11500 },
+  { id: 5, nom: "Lipton Ice Tea", narx: 10000 },
+  { id: 6, nom: "Red Bull", narx: 18000 },
+  { id: 7, nom: "Burn", narx: 17000 },
+  { id: 8, nom: "Bonaqua", narx: 7000 },
+  { id: 9, nom: "Nestle Suv", narx: 8000 },
+  { id: 10, nom: "Fuse Tea", narx: 9500 },
+  { id: 11, nom: "Schweppes", narx: 13000 },
+  { id: 12, nom: "Mountain Dew", narx: 12000 },
+  { id: 13, nom: "Mirinda", narx: 11000 },
+  { id: 14, nom: "7UP", narx: 11500 },
+  { id: 15, nom: "Ayran", narx: 9000 },
+  { id: 16, nom: "Choy", narx: 5000 },
+  { id: 17, nom: "Qahva", narx: 14000 },
+  { id: 18, nom: "Sok", narx: 10000 },
+  { id: 19, nom: "Kompot", narx: 8000 },
+  { id: 20, nom: "Limonad", narx: 9000 }
+]
